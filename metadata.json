@@ -1,0 +1,7 @@
+{
+  "name": "LingoFlash AI",
+  "description": "A smart English learning platform with AI-powered flashcards, auto-generated images, speech, and an automated learning player.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
